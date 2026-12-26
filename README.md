@@ -22,4 +22,4 @@ Análise e Desenvolvimento de Sistemas, Faculdade Anhanguera (5º semestre)
 Português (nativo) · Inglês (intermediário avançado) · Japonês (básico)
 
 ## 📬 Contato
-[LinkedIn](https://www.linkedin.com/in/gustavo-sousa-da-silva) · naruto10sds@gmail.com
+[LinkedIn](https://www.linkedin.com/in/gustavo-sousa-da-silva) · gustavosousadasilva11@gmail.com
