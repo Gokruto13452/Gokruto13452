@@ -1,44 +1,25 @@
-<h1 align="center">🌐 Gustavo Sousa</h1>
-<p align="center">
-  Desenvolvedor <strong>Back-End</strong> | Java ☕ | Spring Boot 🚀 | APIs REST ⚡
-</p>
+<h1 align="center">Gustavo Sousa da Silva</h1>
+<p align="center">Desenvolvedor <strong>Java Júnior</strong> | Back-End</p>
 
 ---
 
-## 👨‍💻 Sobre Mim
-Sou apaixonado por tecnologia e adoro transformar ideias em soluções inteligentes.  
-Trabalho com **Java, Spring Boot, SQL, Docker e Cloud**.  
-Busco sempre aprender e criar aplicações escaláveis e de impacto.
+## 👨‍💻 Sobre mim
+Estudante de Análise e Desenvolvimento de Sistemas focado em back-end, com projetos pessoais em Java, Spring Boot e MySQL. A experiência com atendimento e controle de estoque me ajuda a entender as necessidades de quem usa o sistema. Busco estágio ou vaga júnior como desenvolvedor Java.
 
----
+## ⚡ Tecnologias
+- **Back-end:** Java, Spring Boot, MySQL
+- **Front-end:** HTML, CSS, JavaScript
+- **Outras:** Excel e PowerPoint (avançado), Photoshop, CorelDraw
 
-## ⚡ Habilidades
-<div align="center">
+## 🚀 Projetos
+- **API de Estoque:** API back-end para controle de estoque com Java e Spring Boot. [Ver código](LINK)
+- [Portfólio online](https://gokruto13452.github.io/Apresenta-o/)
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![APIs REST](https://img.shields.io/badge/APIs-00b894?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![Cloud](https://img.shields.io/badge/Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-
-</div>
-
----
+## 🎓 Formação
+Análise e Desenvolvimento de Sistemas, Faculdade Anhanguera (5º semestre)
 
 ## 🌐 Idiomas
-- 🇧🇷 **Português** – Nativo  
-- 🇺🇸 **Inglês** – Avançado  
-- 🇪🇸 **Espanhol** – Intermediário  
-- 🇯🇵 **Japonês** – Básico  
-
----
-
-## 📂 Portfólio
-🔗 [Veja meu portfólio online](https://gokruto13452.github.io/Apresenta-o/)
-
----
+Português (nativo) · Inglês (intermediário avançado) · Japonês (básico)
 
 ## 📬 Contato
-📧 **Email:** naruto10sds@gmail.com  
-💼 **LinkedIn:** [Meu perfil](https://www.linkedin.com/in/gustavo-sousa-da-silva)  
-💻 **GitHub:** [@Gokruto13452](https://github.com/Gokruto13452)  
+[LinkedIn](https://www.linkedin.com/in/gustavo-sousa-da-silva) · naruto10sds@gmail.com
